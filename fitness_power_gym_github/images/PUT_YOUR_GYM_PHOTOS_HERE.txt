@@ -1,0 +1,10 @@
+Place your own gym photographs in this folder. Use the exact filenames listed in README.md:
+gym-hero.jpg
+about-gym.jpg
+weights.jpg
+cardio.jpg
+training.jpg
+gallery-1.jpg
+gallery-2.jpg
+gallery-3.jpg
+contact-gym.jpg
